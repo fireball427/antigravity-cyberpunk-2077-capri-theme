@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="badgeClip">
+      <polygon points="30,14 98,14 114,30 114,98 98,114 30,114 14,98 14,30"/>
+    </clipPath>
+    <filter id="logoRedGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="logoBlueGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian chamfered badge -->
+  <polygon points="30,14 98,14 114,30 114,98 98,114 30,114 14,98 14,30" fill="#05060B"/>
+
+  <!-- Clipped Blackwall vertical crimson streaks inside badge -->
+  <g clip-path="url(#badgeClip)" opacity="0.72">
+        <rect x="58.1" y="14" width="4.4" height="19.6" fill="#FF586D" fill-opacity="0.63"/>
+    <rect x="58.1" y="88.1" width="4.4" height="25.9" fill="#FF586D" fill-opacity="0.63"/>
+    <rect x="73.4" y="14" width="2.4" height="16.2" fill="#D20940" fill-opacity="0.87"/>
+    <rect x="73.4" y="83.2" width="2.4" height="30.8" fill="#D20940" fill-opacity="0.87"/>
+    <rect x="46.6" y="14" width="3.9" height="31.9" fill="#D20940" fill-opacity="0.86"/>
+    <rect x="46.6" y="96.6" width="3.9" height="17.4" fill="#D20940" fill-opacity="0.86"/>
+    <rect x="77.2" y="14" width="3.7" height="27.9" fill="#D20940" fill-opacity="0.60"/>
+    <rect x="77.2" y="95.4" width="3.7" height="18.6" fill="#D20940" fill-opacity="0.60"/>
+    <rect x="33.9" y="14" width="2.9" height="25.2" fill="#E32C5C" fill-opacity="0.65"/>
+    <rect x="33.9" y="95.4" width="2.9" height="18.6" fill="#E32C5C" fill-opacity="0.65"/>
+    <rect x="61.0" y="14" width="3.1" height="19.0" fill="#FF586D" fill-opacity="0.79"/>
+    <rect x="61.0" y="90.6" width="3.1" height="23.4" fill="#FF586D" fill-opacity="0.79"/>
+    <rect x="95.9" y="14" width="4.0" height="24.4" fill="#E32C5C" fill-opacity="0.60"/>
+    <rect x="95.9" y="95.3" width="4.0" height="18.7" fill="#E32C5C" fill-opacity="0.60"/>
+    <rect x="79.2" y="14" width="4.3" height="28.3" fill="#D20940" fill-opacity="0.59"/>
+    <rect x="79.2" y="92.4" width="4.3" height="21.6" fill="#D20940" fill-opacity="0.59"/>
+    <rect x="19.6" y="14" width="4.2" height="25.1" fill="#FF586D" fill-opacity="0.48"/>
+    <rect x="19.6" y="97.0" width="4.2" height="17.0" fill="#FF586D" fill-opacity="0.48"/>
+    <rect x="77.6" y="14" width="2.7" height="23.5" fill="#FF586D" fill-opacity="0.56"/>
+    <rect x="77.6" y="97.2" width="2.7" height="16.8" fill="#FF586D" fill-opacity="0.56"/>
+    <rect x="19.6" y="14" width="2.2" height="27.3" fill="#D20940" fill-opacity="0.53"/>
+    <rect x="19.6" y="90.8" width="2.2" height="23.2" fill="#D20940" fill-opacity="0.53"/>
+    <rect x="28.2" y="14" width="3.9" height="24.3" fill="#E32C5C" fill-opacity="0.64"/>
+    <rect x="28.2" y="92.6" width="3.9" height="21.4" fill="#E32C5C" fill-opacity="0.64"/>
+    <rect x="99.7" y="14" width="3.0" height="24.1" fill="#FF586D" fill-opacity="0.47"/>
+    <rect x="99.7" y="95.3" width="3.0" height="18.7" fill="#FF586D" fill-opacity="0.47"/>
+    <rect x="88.2" y="14" width="2.1" height="21.0" fill="#D20940" fill-opacity="0.57"/>
+    <rect x="88.2" y="94.5" width="2.1" height="19.5" fill="#D20940" fill-opacity="0.57"/>
+  </g>
+
+  <!-- Thick glowing crimson border with neon halo + hot inner edge -->
+  <polygon points="30,14 98,14 114,30 114,98 98,114 30,114 14,98 14,30"
+           fill="none" stroke="#FF2452" stroke-width="3.5" filter="url(#logoRedGlow)"/>
+  <polygon points="30,14 98,14 114,30 114,98 98,114 30,114 14,98 14,30"
+           fill="none" stroke="#FF8FA3" stroke-width="1.2" stroke-opacity="0.9"/>
+
+  <!-- Inner crimson corner L-brackets -->
+  <g fill="none" stroke="#FF4F6D" stroke-width="2.4" stroke-linecap="square" filter="url(#logoRedGlow)">
+    <path d="M 32 42 L 32 32 L 42 32"/>
+    <path d="M 86 32 L 96 32 L 96 42"/>
+    <path d="M 96 86 L 96 96 L 86 96"/>
+    <path d="M 42 96 L 32 96 L 32 86"/>
+  </g>
+
+  <!-- Glowing Electric Blue central reticle -->
+  <g filter="url(#logoBlueGlow)">
+    <polygon points="64,37 91,64 64,91 37,64" fill="none" stroke="#29D8FF" stroke-width="3"/>
+    <polygon points="64,37 91,64 64,91 37,64" fill="none" stroke="#B5F2FF" stroke-width="1"/>
+    <rect x="57" y="57" width="14" height="14" fill="#29D8FF"/>
+    <g stroke="#29D8FF" stroke-width="2.2">
+      <line x1="64" y1="25" x2="64" y2="33"/>
+      <line x1="64" y1="95" x2="64" y2="103"/>
+      <line x1="25" y1="64" x2="33" y2="64"/>
+      <line x1="95" y1="64" x2="103" y2="64"/>
+    </g>
+  </g>
+</svg>

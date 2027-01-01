@@ -1,0 +1,62 @@
+{
+  "id": "cyberpunk-2077",
+  "label": "Cyberpunk 2077",
+  "mode": "dark",
+  "seeds": {
+    "background": "#060408",
+    "foreground": "#F0ECEE",
+    "primary": "#29D8FF",
+    "primaryForeground": "#04080E",
+    "codeForeground": "#6CE4FF",
+    "sidebar": "#13060B",
+    "card": "#1E0911",
+    "homeGlow": "#FF144399",
+    "border": "#FF244D85",
+    "cardBorder": "#FF2E58C8",
+    "link": "#42DEFF",
+    "success": "#4CE094",
+    "warning": "#FFB347",
+    "error": "#FF5C77",
+    "sidebarStrong": "#1B080F",
+    "cardStrong": "#290C16",
+    "borderStrong": "#FF2E58B8",
+    "cardBorderStrong": "#FF406BF2"
+  },
+  "syntax": {
+    "comment": "#968AA8",
+    "punctuation": "#ADA2B8",
+    "property": "#FF8299",
+    "deleted": "#FF5C77",
+    "inserted": "#4CE094",
+    "tag": "#FF5C77",
+    "constant": "#42DEFF",
+    "number": "#FF8A5C",
+    "string": "#FFB347",
+    "attrName": "#FF8299",
+    "builtin": "#42DEFF",
+    "operator": "#FA617D",
+    "variable": "#F0ECEE",
+    "attrValue": "#FFB347",
+    "keyword": "#FF5C77",
+    "function": "#29D8FF",
+    "className": "#7CEBFF",
+    "regex": "#F5C76B"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-hud.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-bg.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

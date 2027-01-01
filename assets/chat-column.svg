@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .anim-glow {
+        animation: barBreath 6.5s ease-in-out infinite;
+      }
+      .anim-blue {
+        animation: bluePulse 4.5s ease-in-out infinite;
+      }
+      .anim-hatch {
+        animation: hatchBreath 9s ease-in-out infinite;
+      }
+      @keyframes barBreath {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes bluePulse {
+        0%, 100% { opacity: 0.62; }
+        50% { opacity: 1; }
+      }
+      @keyframes hatchBreath {
+        0%, 100% { opacity: 0.34; }
+        50% { opacity: 0.62; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .anim-glow, .anim-blue, .anim-hatch {
+          animation: none !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="accentTubeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF2452" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#FF4769" stop-opacity="0.94"/>
+      <stop offset="50%" stop-color="#FF2452" stop-opacity="1"/>
+      <stop offset="90%" stop-color="#FF4769" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#FF2452" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- 45-degree diagonal Cyberpunk HUD hatch pattern -->
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#FF2E58" stroke-width="2" stroke-opacity="0.72"/>
+    </pattern>
+
+    <pattern id="diagHatchBlue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#29D8FF" stroke-width="1.8" stroke-opacity="0.75"/>
+    </pattern>
+
+    <filter id="railRedBlur" x="-400%" y="-2%" width="900%" height="104%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+
+    <filter id="railBlueBlur" x="-400%" y="-5%" width="900%" height="110%">
+      <feGaussianBlur stdDeviation="2.8"/>
+    </filter>
+  </defs>
+
+  <!-- Entire interior (x=24..976) stays 100% transparent for crisp reading -->
+
+  <!-- RGB CHROMATIC EDGE SPLIT: Electric Blue ghost rails -->
+  <line x1="4" y1="0" x2="4" y2="1000" stroke="#29D8FF" stroke-width="2" stroke-opacity="0.42" vector-effect="non-scaling-stroke"/>
+  <line x1="996" y1="0" x2="996" y2="1000" stroke="#29D8FF" stroke-width="2" stroke-opacity="0.42" vector-effect="non-scaling-stroke"/>
+
+  <!-- LEFT RAIL (x=6): THICK multi-layer glowing crimson border -->
+  <line x1="6" y1="0" x2="6" y2="1000" stroke="#D20940" stroke-width="12" stroke-opacity="0.28" vector-effect="non-scaling-stroke" filter="url(#railRedBlur)"/>
+  <line x1="6" y1="0" x2="6" y2="1000" stroke="#FF2452" stroke-width="4" stroke-opacity="0.76" vector-effect="non-scaling-stroke"/>
+  <line x1="6" y1="0" x2="6" y2="1000" stroke="#FF8FA3" stroke-width="1.4" stroke-opacity="0.92" vector-effect="non-scaling-stroke"/>
+
+  <!-- RIGHT RAIL (x=994): THICK multi-layer glowing crimson border -->
+  <line x1="994" y1="0" x2="994" y2="1000" stroke="#D20940" stroke-width="12" stroke-opacity="0.28" vector-effect="non-scaling-stroke" filter="url(#railRedBlur)"/>
+  <line x1="994" y1="0" x2="994" y2="1000" stroke="#FF2452" stroke-width="4" stroke-opacity="0.76" vector-effect="non-scaling-stroke"/>
+  <line x1="994" y1="0" x2="994" y2="1000" stroke="#FF8FA3" stroke-width="1.4" stroke-opacity="0.92" vector-effect="non-scaling-stroke"/>
+
+  <!-- 45-degree diagonal hatch HUD strips tucked cleanly inside x=8..18 and x=982..992 -->
+  <g class="anim-hatch">
+    <!-- Left top & bottom diagonal hatch strips -->
+    <rect x="8" y="34" width="10" height="58" fill="url(#diagHatchBlue)"/>
+    <rect x="8" y="102" width="8" height="36" fill="url(#diagHatch)"/>
+    <rect x="8" y="862" width="8" height="36" fill="url(#diagHatch)"/>
+    <rect x="8" y="908" width="10" height="58" fill="url(#diagHatchBlue)"/>
+    <!-- Right top & bottom diagonal hatch strips -->
+    <rect x="982" y="34" width="10" height="58" fill="url(#diagHatchBlue)"/>
+    <rect x="984" y="102" width="8" height="36" fill="url(#diagHatch)"/>
+    <rect x="984" y="862" width="8" height="36" fill="url(#diagHatch)"/>
+    <rect x="982" y="908" width="10" height="58" fill="url(#diagHatchBlue)"/>
+  </g>
+
+  <!-- Faint telemetry barcode pips & micro-ticks tucked along outer rail strips (x=10..17, x=983..990) -->
+  <g fill="#FF4769" fill-opacity="0.52">
+    <rect x="10" y="160" width="6" height="3"/>
+    <rect x="10" y="167" width="4" height="2"/>
+    <rect x="10" y="172" width="7" height="4"/>
+    <rect x="10" y="180" width="5" height="2"/>
+    <rect x="10" y="186" width="6" height="1"/>
+    <rect x="10" y="490" width="6" height="2"/>
+    <rect x="10" y="496" width="4" height="6"/>
+    <rect x="10" y="506" width="6" height="2"/>
+    <rect x="10" y="810" width="7" height="3"/>
+    <rect x="10" y="817" width="4" height="2"/>
+    <rect x="10" y="823" width="6" height="4"/>
+
+    <rect x="984" y="470" width="6" height="3"/>
+    <rect x="986" y="477" width="4" height="2"/>
+    <rect x="983" y="483" width="7" height="4"/>
+    <rect x="985" y="491" width="5" height="2"/>
+    <rect x="984" y="640" width="6" height="2"/>
+    <rect x="986" y="646" width="4" height="6"/>
+    <rect x="984" y="656" width="6" height="2"/>
+    <rect x="983" y="810" width="7" height="3"/>
+    <rect x="986" y="817" width="4" height="2"/>
+    <rect x="984" y="823" width="6" height="4"/>
+  </g>
+  <g fill="#29D8FF" fill-opacity="0.58">
+    <rect x="11" y="194" width="5" height="3"/>
+    <rect x="11" y="514" width="5" height="3"/>
+    <rect x="984" y="499" width="5" height="3"/>
+    <rect x="984" y="664" width="5" height="3"/>
+  </g>
+
+  <!-- RIGHT RAIL: intense breathing glowing vertical crimson Blackwall accent bar (y=130..440) -->
+  <g class="anim-glow">
+    <line x1="994" y1="130" x2="994" y2="440" stroke="#FF2452" stroke-width="16" stroke-opacity="0.46" vector-effect="non-scaling-stroke" filter="url(#railRedBlur)"/>
+    <line x1="994" y1="130" x2="994" y2="440" stroke="url(#accentTubeGrad)" stroke-width="5" vector-effect="non-scaling-stroke"/>
+    <line x1="994" y1="130" x2="994" y2="440" stroke="#FFA3B5" stroke-width="2" stroke-opacity="0.96" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <!-- Pulsing ELECTRIC BLUE glowing corner highlight segments -->
+  <g class="anim-blue">
+    <line x1="6" y1="28" x2="6" y2="102" stroke="#29D8FF" stroke-width="10" stroke-opacity="0.42" vector-effect="non-scaling-stroke" filter="url(#railBlueBlur)"/>
+    <line x1="6" y1="28" x2="6" y2="102" stroke="#29D8FF" stroke-width="3.2" vector-effect="non-scaling-stroke"/>
+    <line x1="6" y1="28" x2="6" y2="102" stroke="#BDF3FF" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+
+    <line x1="6" y1="898" x2="6" y2="972" stroke="#29D8FF" stroke-width="10" stroke-opacity="0.42" vector-effect="non-scaling-stroke" filter="url(#railBlueBlur)"/>
+    <line x1="6" y1="898" x2="6" y2="972" stroke="#29D8FF" stroke-width="3.2" vector-effect="non-scaling-stroke"/>
+    <line x1="6" y1="898" x2="6" y2="972" stroke="#BDF3FF" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+
+    <line x1="994" y1="28" x2="994" y2="96" stroke="#29D8FF" stroke-width="10" stroke-opacity="0.42" vector-effect="non-scaling-stroke" filter="url(#railBlueBlur)"/>
+    <line x1="994" y1="28" x2="994" y2="96" stroke="#29D8FF" stroke-width="3.2" vector-effect="non-scaling-stroke"/>
+    <line x1="994" y1="28" x2="994" y2="96" stroke="#BDF3FF" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+
+    <line x1="994" y1="904" x2="994" y2="972" stroke="#29D8FF" stroke-width="10" stroke-opacity="0.42" vector-effect="non-scaling-stroke" filter="url(#railBlueBlur)"/>
+    <line x1="994" y1="904" x2="994" y2="972" stroke="#29D8FF" stroke-width="3.2" vector-effect="non-scaling-stroke"/>
+    <line x1="994" y1="904" x2="994" y2="972" stroke="#BDF3FF" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>
